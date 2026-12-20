@@ -1,4 +1,6 @@
-# Anas Yazidi
+<h3 align="center">
+   Anas Yazidi
+</h3>
 
 <h3 align="center">
   Computer Science & Intelligent Systems Student
