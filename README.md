@@ -5,7 +5,7 @@
 </h3>
 
 <p align="center">
-  Academic Researcher · AI & Technology Content Creator · Bug Bounty Hunter
+  Academic Researcher · Bug Bounty Hunter 
 </p>
 
 <p align="center">
@@ -36,7 +36,6 @@ I explore technology through hands-on projects, security labs, research, and tec
 
 ### 🎯 Current Focus
 
-- 🤖 Artificial Intelligence & Machine Learning
 - 🔐 Web Security & Bug Bounty
 - 🧪 Academic Research & Technical Writing
 - 💻 Software Engineering & Backend Development
