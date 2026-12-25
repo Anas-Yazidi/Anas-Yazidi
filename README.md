@@ -7,7 +7,7 @@
 </h3>
 
 <p align="center">
-  Academic Researcher · Bug Bounty Hunter 
+  Academic Researcher | Bug Bounty & Pentesting Specialist | 
 </p>
 
 <p align="center">
@@ -39,7 +39,7 @@ I explore technology through hands-on projects, security labs, research, and tec
 ### 🎯 Current Focus
 
 - 🔐 Web Security & Bug Bounty
-- 🧪 Academic Research & Technical Writing
+- 🧪 Academic Research & Technical Content Creation
 - 💻 Software Engineering & Backend Development
 
 ### 🛠️ Technologies & Tools
